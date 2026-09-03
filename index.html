@@ -377,6 +377,8 @@ section{padding:5.5rem 8vw}
 #contact .s-eye{color:var(--gold)}
 #contact .s-eye::before{background:var(--gold)}
 .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:4.5rem;margin-top:3rem;position:relative;z-index:1}
+.contact-info-block{order:1}
+@media(max-width:820px){.contact-info-block{order:2}}
 .c-detail{display:flex;flex-direction:column;gap:.85rem;margin-bottom:1.8rem}
 .c-detail a{font-size:.93rem;color:rgba(255,255,255,.65);display:flex;align-items:center;gap:.55rem;transition:color .2s}
 .c-detail a:hover{color:var(--goldlt)}
@@ -1029,10 +1031,9 @@ function renderUniCSAPayPal() {
   <p class="s-body reveal d2" style="color:rgba(255,255,255,.5);margin-bottom:0">Completa el formulario y nos pondremos en contacto contigo para iniciar el proceso de validación de tu candidatura.</p>
 
   <div class="contact-grid">
-    <div class="reveal">
+    <div class="reveal contact-info-block">
       <div class="c-detail">
         <!-- 🔧 REMPLACER: Votre email institutionnel -->
-        <a href="mailto:contact@unicsar.com"><span class="ic">✉</span> contact@unicsar.com</a>
         <a href="mailto:admission@unicsar.com"><span class="ic">✉</span> admission@unicsar.com</a>
         <!-- 🔧 REMPLACER: Votre numéro WhatsApp (format international sans +) -->
         <a href="https://wa.me/14709353160" target="_blank" rel="noopener"><span class="ic">📱</span> WhatsApp directo</a>
@@ -1178,7 +1179,6 @@ function renderUniCSAPayPal() {
       <h4>Contacto</h4>
       <ul>
         <!-- 🔧 REMPLACER emails, WhatsApp, site web -->
-        <li><a href="mailto:contact@unicsar.com">contact@unicsar.com</a></li>
         <li><a href="mailto:admission@unicsar.com">admission@unicsar.com</a></li>
         <li><a href="https://wa.me/14709353160">WhatsApp</a></li>
         <li><a href="https://unicsar.com">unicsar.com</a></li>
